@@ -1,0 +1,25 @@
+## Why?
+Have you ever watched a film, read a book, played an adventure or RPG game and got really immersed into that world but left wanting for more? You enjoyed the quests, the backstories, the characters, the turn of events, ... but you often noticed that it is all scripted. It is a limited construct authored by humans. They let you glimpse at their fabricated world. You only see and experience the narrative paths designed for you. You have limited choices among pre-written dialogues, cut-off scenes. 
+
+Ever wished you could ask questions to anybody in that story, interact your own way and get responses which are their own? Whished you could go on a tangent, digress to something completely different? You could delve into a minor side-story or secondary characters you found more interesting? Wished that world was as limitless and free as reality. Something unscripted. Without plot-holes because characters have a real past, because your story is part of a real, single, coherent history in a fictional world. 
+
+I don't think it is fully possible but I'm convinced we can do better than the dominant fictional models, than what you find in a book, a movie, a game, etc. 
+
+One way to do it is to have other people like you take part in the story, like a massively multiplayer online game. But those can be disappointing because players don't believe in the fictional world; they know it's another leisure activity. They are not there all the time, they won't be there for a lifetime. And they often introduce their own concern from real life into the game.
+
+# What?
+A better approach would be a virtual world where characters are played by machines. Just like bots in video games. But the difference is that they are not brainless dummies with scripted behaviour and dialogues. When you land into the game they have been in that world for a long time, eveything you see is the result of their actions. Like us they can have a longer life, they can think independently and they experience pain, pleasure and try to survive. We put them under the same evolutionary conditions as us and see how they can deal with it.
+
+# Implementation
+
+The idea is to build a proof of concept, a basic prototype to see how things work and get inspired or inspire other initiatives. To start the ball rolling. It's won't have fancy visuals and fancy AI, etc. Instead the focus will be on an open platform where world objects and 'bots' can be developed by anyone. It will be very simple but modular and collaboratively extensible.
+
+# That's impossible!
+
+Yeah, despite all the amazing progresses in narrow AI in recent years we are very far away from artificial general intelligence. Common sense, ability to learn from few examples, real emotions, ability to model things in your mind before trying them, multi-skilled agents, knowledge transfer, human-like communication abilities, ... none of that is feasible at the moment. 
+
+So what about this idea of having human-like intelligent bots? Well, let's start with the end and assume this will be possible one day. We then introduce a few key elements to help things happening:
+* we provide **a virtual world**: it is a sandbox where anything can happen. Safe for humans and our reality. It will help the bots evolve freely without caring about morally negative consequences within our reality. This offers a standard platform for people to create their own bots;
+* **open platform**: bots will be implemented externally by independent teams; as part of this project we only provide example bots but very dumb. Real experts are welcome to step in and create their own intelligent agent on their own machines. They will interract with our world via a web API;
+* **zero prior knowledge**: you could create an illusion of smart behaviour by using traditional procedural techniques. But what's the point of having yet another scripted agent that reacts to known world events and communication keywords with mostly predefined actions? So we introduce this crucial rule of having no (or almost no) prior knowledge about the virtual world. They have to learn as much as possible via experience, tradition and observation. If possible the world logic will try to penalise bots that use knowledge embedded by humans. We may also want to apply the same drastic rules to cognitive process: it should be, as much as possible, emergent rather than scripted;
+* **evolutionary life**: the bots will be born into the world and may have a long life. We don't expect them to hit the ground running. Moreover they can reproduce, so intelligence can happen via long-term and large quantity of experiences and inter-generational activities. Intelligence can obviously also evolve through regular improvement of the bot algorithms; but that's not the only way. The world will promote survival of the fittest via life-challenging events and competition for resources. Health/survival and a simple model of pain and pleasure will be embedded in the world logic. That should give bots inner drive, practical aims and possibly more subtle psychological processes.
