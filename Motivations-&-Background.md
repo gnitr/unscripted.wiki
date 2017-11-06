@@ -23,3 +23,38 @@ So what about this idea of having human-like intelligent bots? Well, let's start
 * **open platform**: bots will be implemented externally by independent teams; as part of this project we only provide example bots but very dumb. Real experts are welcome to step in and create their own intelligent agent on their own machines. They will interract with our world via a web API;
 * **zero prior knowledge**: you could create an illusion of smart behaviour by using traditional procedural techniques. But what's the point of having yet another scripted agent that reacts to known world events and communication keywords with mostly predefined actions? So we introduce this crucial rule of having no (or almost no) prior knowledge about the virtual world. They have to learn as much as possible via experience, tradition and observation. If possible the world logic will try to penalise bots that use knowledge embedded by humans. We may also want to apply the same drastic rules to cognitive process: it should be, as much as possible, emergent rather than scripted;
 * **evolutionary life**: the bots will be born into the world and may have a long life. We don't expect them to hit the ground running. Moreover they can reproduce, so intelligence can happen via long-term and large quantity of experiences and inter-generational activities. Intelligence can obviously also evolve through regular improvement of the bot algorithms; but that's not the only way. The world will promote survival of the fittest via life-challenging events and competition for resources. Health/survival and a simple model of pain and pleasure will be embedded in the world logic. That should give bots inner drive, practical aims and possibly more subtle psychological processes.
+
+# Derived projects
+
+If successfull, the initial project can lead to many interesting research strands, well beyond Computer Science, AI or video games:
+* experiments with unguided AI life evolution
+* a new type of Turing test (comparing humans ands bots ability to solve virtual world challenges)
+* a way for AI researchers to experiment with their own algorithms, and compare their achievements with others
+* a safe sandbox for future real-world intelligences
+* complex, unique and novel narratives not created by humans, with new tropes, no plot-holes
+* stimulate philosophical, psychological and ethical questions
+* playground for evolutionary, non-human behaviours
+* emergent agent-agent communication
+* virtual-world history
+* what if? Let a world develop by itself then after a long period of tiem we tweak it (modify bots, events, world) to see what happens; We could also create time travel for bots and other time and space disruptions. What if? We seed a world with a setting close to what happened in human history to see how bots would solve a problem.
+* study of agent-human interactions
+* video game NPCs that are not dumb or predictable 
+* ...
+
+# Similar projects
+
+* **Open AI Gym**: an open and standardising framework maintained by AI experts to let researchers experiment with reinforcement learning algorithms/models and compare the results. There are many things in common with Unscripted. The main components are the same: a world/environment, an agent, action and feedback and a rendering engine. All of that will be open source and extensible.
+
+I have thought about this a long time ago and never had the time or chance to do anything about it so I decided to give it a shot anyway, even if it fails or may look very naive compared to other projects like Open AI Gym. The Unscripted framework has more baggage (which is a disadvantage) because it's part of larger and more personal vision and set of goals. Unscripted is a web service where the world logic is independent from the bot minds. That architecture could help with the desire to enforce zero prior knowledge by initially concealing the logic and structure of the world from people who build the bot minds (and the bots themselves). Other major differences between the Gym and Unscripted: evolutionary mechanisms will be at the heart of the framework, the focus is on human-like situations and problems (and hence do not necessarily have optimal solutions or sequence of actions), it is multi-agents, it should allow the exploration of other questions than pure AI.
+
+Reinforcement in Unscripted will be different. The World will give feedback to the bots but they will be rare. Primary feedbacks will be pain or pleasure or something similar for some actions only. The idea is to let the bot derive and create their own reward and value system around those. The ideal would be to have the most minimal reward system for bots to bootstrap their goal-driven behaviour and intellectual evolution but let them extend and even override that reward system based on their own experience. This could raise many interesting questions about behaviour, ethics, etc. This needs much more thoughts but one possibility would be to implement a multichannel sensory system. Basically the world sends a sensation with a certain intensity and a channel ID. The bot can learn to associate the sensation with pain or pleasure and alter the intensity, i.e. r = k * s (reward = (a learned factor) * world-supplied-sensation). k can be negative or positive.
+
+* **WestWorld**: a movie and a TV series about a theme park populated by ultra-realistic bots. Unscripted is similar in the sense that we provide a world with human-like bots where naratives are important. What's different in Unscripted: bots are not 'coded'; the narratives are not scripted; the artificial world is virtual, much simpler than reality and not-photorealistic; humans may enter the world but their 'body', characteristics and privileges will be identical to bots, only the mind will differ; bots can reproduce; they are born babies and have a single but full life.
+
+"I would sometimes look at the side characters in those movies, hanging out by the saloon doors, or crossing the street, or working on a railroad, and think, Well, actually, that’s kind of more like who I would have been in the Old West. I wonder what their story is. To do it together in this show allowed us to explore all those stories. . . . That was irresistible to me." - Lisa Joy (interviewd by The New Yorker)
+
+# Open questions
+
+There are many open questions. How to build a simple but working model that allows bots to come up with more advanced psychology? What communication should be like? How human-like do we want the bots to be? How can we technically enforce rules that will promote general artificial intelligence? ...
+
+Some of those questions are very challenging or have many valid answers. We can't explore them all but they are a fascinating aspect of the project and hopefully even a basic, working implementation will provide many occasions to investigate them and try new ideas.
