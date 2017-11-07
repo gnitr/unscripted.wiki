@@ -9,7 +9,10 @@ Main components:
 * **Non-living object** logic (extensible): e.g.  tree, a chair, and how they interract with bots and other objects
 * **Living objects**: i.e. bots
 * **Web API** for the bots to communicate with the world and its objects
+* **Bot Mind**: a piece of code that remotely controls a bot via the Web API
 * **Visualisation** (e.g. a 2D map of the world in a web page), via Web API
+
+Having the Bot Mind implemented on the client side makes the system more open. It is also a strategy to prevent the AI implementation from knowing and using internal state of the world. The API will only expose what a bot can observe from it's position in the world.
 
 ## Other ideas
 
