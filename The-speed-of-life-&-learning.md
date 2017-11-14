@@ -43,3 +43,13 @@ The last two items are the most crucial for a proof of concept. We'll need to ha
 * **How can we optimise the framework architecture and code?**
 
 This all seem completely impossible. Which makes things even more exciting! For a very first proof of concept I'd be ready to simplify the world to the absolute maximum to show *any* kind of adaptation is possible. Then we can start developing things from there. Increasing the complexity of the world and working with faster framework and more educated generations. 
+
+## Optimisations
+
+Possible optimisations:
+* cheat and run the bots on the server, by bypasssing the web API
+* run the database in memory (with regular and async dumps to disk)
+* custom coding of the bots minds (still without prior-knowledge or rules but with smaller models and tightly written code)
+* use GPU optimisation for bots minds
+* parallel processing
+* distributed processing on a few machines
