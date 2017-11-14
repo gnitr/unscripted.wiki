@@ -14,6 +14,9 @@ Main components:
 
 Having the Bot Mind implemented on the client side makes the system open to external contributors. It is also a strategy to prevent the AI implementation from knowing and using internal state of the world. The API will only expose what a bot can observe from it's position in the world.
 
+
+![](https://github.com/gnitr/unscripted/blob/master/doc/unscripted-architecture.png)
+
 ## Other ideas
 
 * support for individual memorisation of events
