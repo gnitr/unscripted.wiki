@@ -41,7 +41,7 @@ If successfull, the initial project can lead to many interesting research strand
 * video game NPCs that are not dumb or predictable 
 * ...
 
-# Similar projects
+# Related Works
 
 * **Open AI Gym**: an open and standardising framework maintained by AI experts to let researchers experiment with reinforcement learning algorithms/models and compare the results. There are many things in common with Unscripted. The main components are the same: a world/environment, an agent, action and feedback and a rendering engine. All of that will be open source and extensible.
 
