@@ -22,3 +22,23 @@ We can't completely avoid the definition of a time step. Bots can perform discre
 
 Some actions in the future could take longer. For instance if a bot chops a tree. So should we **slit actions into smaller pieces** that match our 0.6s time step? A simple approach would be to give a completion duration to each action, if much more than ~0.6s then it will be like a progress bar: the first action starts the progress and they can cancel at any time. If they cancel and restart, it will be from 0. Or we could save the progress in the state of the object (e.g. tree.chopped = 0.4 for 40% chopped) which would be more realistic and allow more interesting scenarios (chop a bit every day, or multiple bots chopping the same tree to finish faster).
 
+**How fast should things go to let bots learn quickly?**
+
+I haven't implemented any adaptive bot's mind yet. They just act randomly. Probably the hardest challenge in Unscripted is the ability for bots to learn in the almost complete absence of feedback. One of the core principles of Unscripted is to see how adaptive life can emerge from just a few nature-inspired ingredients and without any artificial feedback. There is not even a concept of pain or pleasure to guide their minds. They can learn to interpret external states, actions and their results as pain and pleasure if they decide to but the world engine won't give them anything like that. The key element that triggers the adaptive dynamic is reproduction, that is the ability for part of a bot's mind to survive through their children.
+
+The consequence of this is that learning will be terribly slow. And since we start from zero knowledge about the world, the first generations of bots will be completely dumb. It will take many generations and many death to witness the faintest sign of adaptations. We don't want to wait millions of real-time years!
+
+So here are some possible ways to speed things up:
+* shorter lifespan (at least a the beginning)
+* exaggerate the effects of shortage of primary needs (e.g. an 'hour' without a drink and the bot dies of dehydration)
+* increase the population size
+* keep the world simpler and small (less things to learn, smaller search space)
+* bots minds that learn more quickly
+* faster acting bots and faster world engine
+
+The last two items are the most crucial for a proof of concept. We'll need to have bots with very fast minds (i.e. decision making code running on the client side) and a server-side framework that can cope with a deluge of actions. Things are getting perhaps even more unrealistic if we consider that I can only afford to work with a i7 laptop at the moment. This leads to a few other questions.
+
+* How many actions per seconds?
+* How can we make the bot minds learn more rapidly in general? Extract the most from their experience.
+* How can we optimise the framework architecture and code?
+
