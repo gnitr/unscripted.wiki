@@ -38,7 +38,8 @@ So here are some possible ways to speed things up:
 
 The last two items are the most crucial for a proof of concept. We'll need to have bots with very fast minds (i.e. decision making code running on the client side) and a server-side framework that can cope with a deluge of actions. Things are getting perhaps even more unrealistic if we consider that I can only afford to work with a i7 laptop at the moment. This leads to a few other questions.
 
-* How many actions per seconds?
-* How can we make the bot minds learn more rapidly in general? Extract the most from their experience.
-* How can we optimise the framework architecture and code?
+* **How many actions per seconds?**
+* **How can we make the bot minds learn more rapidly in general? Extract the most from their experience?**
+* **How can we optimise the framework architecture and code?**
 
+This all seem completely impossible. Which makes things even more exciting! For a very first proof of concept I'd be ready to simplify the world to the absolute maximum to show *any* kind of adaptation is possible. Then we can start developing things from there. Increasing the complexity of the world and working with faster framework and more educated generations. 
