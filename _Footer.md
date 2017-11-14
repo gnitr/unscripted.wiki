@@ -1,1 +1,1 @@
-Copyright (c) Artilligence
+Copyright © 2017 Artilligence
