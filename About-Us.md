@@ -2,4 +2,3 @@ I have some background in software engineering, a bit in AI and film studies. If
 
 If you borrow anything from here, please be nice and give credit or link back to it. The goal is to promote this particular approach and I'm interested to learn what other similar initiatives look like.
 
-Unscripted Copyright (c) 2017 Artilligence Ltd
