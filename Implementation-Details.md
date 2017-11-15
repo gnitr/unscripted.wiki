@@ -24,9 +24,14 @@ Having the Bot Mind implemented on the client side makes the system open to exte
 * bots can alter the world
 * bots can create new things
 * bots can communicate (using emergent language expressed in ascii strings)
+* improve the rendering of the world with nicer 3D models
+* bots have physical and inherited attributes such as maximum height, max strength or facial traits (for aesthetic purpose and help with relatedness, uniqueness, identification of bots)
+* ...
 
 ## Questions
 * human genome and brain doesn't contain memories; but the bot genome could potentially be a complete snapshot of a mind; should it be avoided, if so how, if not what are the implications?
 * can bot evolution really emerge from the genetic transmission and survival?
 * how does the bot mind update itself during its life if there are no predefined feedback or reward system from the world? Everything is neutral; can the bots build their reward system from it?
 * could we create a self-modifying mind? if so, how much can be changed and how can it be changed?
+* ...
+
