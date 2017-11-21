@@ -1,7 +1,7 @@
 ## Requirements
 
 * Python 2.7+
-* Mongodb
+* Mongodb 2.6+ or 3.2+
 
 ## Set up a development environment
 
@@ -9,7 +9,7 @@
 * checkout the latest stable tag (e.g. 0.2)
 * create a virtual environment
 * populate it with pip install -r requirements.txt
-* start your mongo server
+* start your mongo server (on default port 27017)
 * create a file called local.py under unscripted/settings with something like this:
 
 `from .base import *`
@@ -17,7 +17,9 @@
 `DEBUG = True`
 
 `SECRET_KEY = 'yoursecrekey'`
+
 `ALLOWED_HOSTS = ['*']`
+
 `DB_THINGS['PORT'] = 27017`
 
 * python manage.py migrate
