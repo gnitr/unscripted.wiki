@@ -55,3 +55,11 @@ Possible optimisations:
 * use GPU optimisation for bots minds
 * parallel processing
 * distributed processing on a few machines
+
+## Targets and Measurements
+
+Target performance level for the server side framework (API+World Engine): we want to support a population of 100 bots living 100 times faster than humans. 
+
+All tests done with bot mind and framework on the same laptop (i7 6500U / 2 cores, 12GB RAM) with no other demanding processes:
+* 20 Nov 2017: 56000 times below target
+
