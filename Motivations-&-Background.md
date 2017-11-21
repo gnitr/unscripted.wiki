@@ -24,19 +24,19 @@ So what about this idea of having human-like intelligent bots? Well, let's start
 * **zero prior knowledge**: you could create an illusion of smart behaviour by using traditional procedural techniques. But what's the point of having yet another scripted agent that reacts to known world events and communication keywords with mostly predefined actions? So we introduce this crucial rule of having no (or almost no) prior knowledge about the virtual world. They have to learn as much as possible via experience, tradition and observation. If possible the world logic will try to penalise bots that use knowledge embedded by humans. We may also want to apply the same drastic rules to cognitive process: it should be, as much as possible, emergent rather than scripted;
 * **evolutionary life**: the bots will be born into the world and may have a long life. We don't expect them to hit the ground running. Moreover they can reproduce, so intelligence can happen via long-term and large quantity of experiences and inter-generational activities. Intelligence can obviously also evolve through regular improvement of the bot algorithms; but that's not the only way. The world will promote survival of the fittest via life-challenging events and competition for resources. Health/survival and a simple model of pain and pleasure will be embedded in the world logic. That should give bots inner drive, practical aims and possibly more subtle psychological processes.
 
-# Derived projects
+# Related Research Areas
 
-If successfull, the initial project can lead to many interesting research strands, well beyond Computer Science, AI or video games:
+If successful, the initial project can lead to many interesting research strands, well beyond Computer Science, AI or video games:
 * experiments with unguided AI life evolution
-* a new type of Turing test (comparing humans ands bots ability to solve virtual world challenges)
+* a new type of Turing test (comparing humans and bots ability to solve virtual world challenges)
 * a way for AI researchers to experiment with their own algorithms, and compare their achievements with others
-* a safe sandbox for future real-world intelligences
+* a safe sandbox for future real-world artificial intelligence
 * complex, unique and novel narratives not created by humans, with new tropes, no plot-holes
 * stimulate philosophical, psychological and ethical questions
-* playground for evolutionary, non-human behaviours
+* playground for evolutionary, non-human behaviors
 * emergent agent-agent communication
 * virtual-world history
-* what if? Let a world develop by itself then after a long period of tiem we tweak it (modify bots, events, world) to see what happens; We could also create time travel for bots and other time and space disruptions. What if? We seed a world with a setting close to what happened in human history to see how bots would solve a problem.
+* what if? Let a world develop by itself then after a long period of time we tweak it (modify bots, events, world) to see what happens; We could also create time travel for bots and other time and space disruptions. What if? We seed a world with a setting close to what happened in human history to see how bots would solve a problem.
 * study of agent-human interactions
 * video game NPCs that are not dumb or predictable 
 * ...
