@@ -60,8 +60,11 @@ Possible optimisations:
 
 Target performance level for the server side framework (API+World Engine): we want to support a population of 100 bots living 100 times faster than humans. 
 
-All tests done with bot mind and framework on the same laptop (i7 6500U / 2 cores, 12GB RAM, cpython) with no other demanding processes:
+All tests done with bot mind and framework on the same laptop (i7 6500U / 2 cores, 12GB RAM, cpython) with no other demanding processes. The test is done by running 
+
+`python manage.py utest any simulate --cycles 100`
+
 * 20 Nov 2017: ~20000 times below target (~2^14) (~50000 x on Raspberry Pi 3, using pypy  ~2^16)
 * 23 Nov 2017: ~10000 times below target (~2^13) (~20000 x on Pi)
-* 24 Nov 2017: ~5000 times below target (~2^12) (~9000 x on Pi). Optimisation: django-cached the actions of all the types of Things. Note that the small population of 10 bots now acts in near real-time (i.e. a virtual walking step takes as long as a real step). This is still far too slow to start working on reinforcement learning.
+* 24 Nov 2017: ~5000 times below target (~2^12) (~16000 x on Pi). Optimisation: django-cached the actions of all the types of Things. Note that the small population of 10 bots now acts in near real-time (i.e. a virtual walking step takes as long as a real step). This is still far too slow to start working on reinforcement learning. Noticed that the speed slowly increases when the simulation is running over 300+ cycles. I've seen ~9000 x on pi3 after 1000 cycles.
 
