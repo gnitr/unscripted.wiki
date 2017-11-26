@@ -5,7 +5,7 @@ The architecture will be open and modular. Contributors will be able to take con
 There will be a very crude web visualisation of a world and the bots so anyone can have an overview of the activity. More advanced and fancy visualisations can be contributed later by using the web api.
 
 Main components:
-* **World logic**: a simulated time-space continuum filled with objects with physical laws, interraction rules and mechanism, turn based system for bot actions, ...
+* **World Engine**: execute all actions from the bots, update the world and keep it coherent
 * **Non-living object** logic (extensible): e.g.  tree, a chair, and how they interract with bots and other objects
 * **Living objects**: i.e. bots
 * **Web API** for the bots to communicate with the world and its objects
@@ -14,8 +14,9 @@ Main components:
 
 Having the Bot Mind implemented on the client side makes the system open to external contributors. It is also a strategy to prevent the AI implementation from knowing and using internal state of the world. The API will only expose what a bot can observe from it's position in the world.
 
-
 <img src="https://github.com/gnitr/unscripted/blob/master/doc/unscripted-architecture.png" height="500"/>
+
+The World Engine uses a database to store, retrieve and update the World and thing states. There will be different backends: mongodb, pymemdb (in-memory collection of python objects), apidb (a proxy used by python clients to interact with the world, will be used by the remote bot minds).
 
 ## Other ideas
 
