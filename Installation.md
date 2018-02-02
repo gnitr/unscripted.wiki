@@ -27,7 +27,9 @@ The world visualisation and web api is currently broken as I have moved the serv
 `UNSCRIPTED_ENGINE_BACKEND = 'pymemdb'`
 
 `UNSCRIPTED_REMOTE_API = 'ws://127.0.0.1:8000/'`
+
 `UNSCRIPTED_REQUEST_BACKEND = 'WSSession'`
+
 `UNSCRIPTED_REQUEST_ASYNC = 1`
 
 
