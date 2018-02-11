@@ -41,11 +41,11 @@
 * simulate 100 cycles: `python manage.py utest any simulate --cycle 100`
 
 # Visualise the World
-* you can also visualise the world while the server is running by pointing your browser to http://localhost:8000/worlds/`WORLDID` . Where `WORLDID` is a unique identifier for the world that can be obtained by running `python manage.py ucore info`
+* you can also visualise the world while the server is running by pointing your browser to http://localhost:8000/worlds/WORLDID . Where WORLDID is a unique identifier for the world that can be obtained by running `python manage.py ucore info`
 
 # Access the API
 * the Web API is available at http://localhost:8000/api/1
 * to see all worlds: http://localhost:8000/api/1/worlds
-* to see all things in a world: http://localhost:8000/api/1/worlds/`WORDID`/things
-* alternatively: http://localhost:8000/api/1/things?rootid=`WORLDID`
-* to see all bots in a world: http://localhost:8000/api/1/things?rootid=`WORLDID`&module=bot
+* to see all things in a world: http://localhost:8000/api/1/worlds/WORDID/things
+* alternatively: http://localhost:8000/api/1/things?rootid=WORLDID
+* to see all bots in a world: http://localhost:8000/api/1/things?rootid=WORLDID&module=bot
