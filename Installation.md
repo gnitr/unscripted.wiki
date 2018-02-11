@@ -34,7 +34,7 @@
 * let it run, now open a different terminal session session and:
 * (re)create a new virtual world: `python manage.py ucore crunch; python manage.py ucore new`
 * populate the world with bots: `python manage.py utest any repop_well`
-* simulate 100 cycles: python manage.py utest any simulate --cycle 100
+* simulate 100 cycles: `python manage.py utest any simulate --cycle 100`
 * you can also visualise the world while the server is running by pointing your browser to http://localhost:8000/worlds/<WORLDID> . Where <WORLDID> is a unique identifier for the world that can be obtained by running `python manage.py ucore info`
 
 
