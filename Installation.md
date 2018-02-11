@@ -1,7 +1,3 @@
-## Note
-
-The world visualisation and web api is currently broken as I have moved the server from http to a websocket. It will be repaired soon.
-
 ## Requirements
 
 * Python 3.6+
@@ -9,8 +5,8 @@ The world visualisation and web api is currently broken as I have moved the serv
 ## Set up a development environment
 
 * clone the repo
-* checkout the latest stable tag (e.g. 0.3)
-* create a virtual environment
+* checkout the latest stable tag (e.g. 0.4)
+* create a python virtual environment (use conda or virtualenv)
 * populate it with pip install -r requirements.txt
 * create a file called local.py under unscripted/settings with something like this:
 
@@ -26,7 +22,7 @@ The world visualisation and web api is currently broken as I have moved the serv
 
 `UNSCRIPTED_ENGINE_BACKEND = 'pymemdb'`
 
-`UNSCRIPTED_REMOTE_API = 'ws://127.0.0.1:8000/'`
+`UNSCRIPTED_REMOTE_API = 'ws://127.0.0.1:8000/api/1/'`
 
 `UNSCRIPTED_REQUEST_BACKEND = 'WSSession'`
 
@@ -38,5 +34,7 @@ The world visualisation and web api is currently broken as I have moved the serv
 * let it run, now open a different terminal session session and:
 * (re)create a new virtual world: python manage.py ucore crunch; python manage.py ucore new
 * populate the world with bots: python manage.py utest any repop_well
-* simulate 10 cycles: python manage.py utest any simulate --cycle 10
+* simulate 100 cycles: python manage.py utest any simulate --cycle 100
+* you can also visualise the world while the server is running by pointing your browser to http://localhost:8000/worlds/<WORLDID> . Where <WORLDID> is a unique identifier for the world that can be obtained by running `python manage.py ucore info`
+
 
