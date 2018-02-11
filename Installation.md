@@ -30,7 +30,7 @@
 
 
 * `python manage.py migrate`
-* run the web server: python manage.py ucore runserver
+* run the web server: `python manage.py ucore runserver`
 * let it run, now open a different terminal session session and:
 * (re)create a new virtual world: `python manage.py ucore crunch; python manage.py ucore new`
 * populate the world with bots: `python manage.py utest any repop_well`
