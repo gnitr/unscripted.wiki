@@ -7,7 +7,7 @@
 * clone the repo
 * checkout the latest stable tag (e.g. 0.4)
 * create a python virtual environment (use conda or virtualenv)
-* populate it with pip install -r requirements.txt
+* populate it with `pip install -r requirements.txt`
 * create a file called local.py under unscripted/settings with something like this:
 
 `from .base import *`
@@ -29,11 +29,11 @@
 `UNSCRIPTED_REQUEST_ASYNC = 1`
 
 
-* python manage.py migrate
+* `python manage.py migrate`
 * run the web server: python manage.py ucore runserver
 * let it run, now open a different terminal session session and:
-* (re)create a new virtual world: python manage.py ucore crunch; python manage.py ucore new
-* populate the world with bots: python manage.py utest any repop_well
+* (re)create a new virtual world: `python manage.py ucore crunch; python manage.py ucore new`
+* populate the world with bots: `python manage.py utest any repop_well`
 * simulate 100 cycles: python manage.py utest any simulate --cycle 100
 * you can also visualise the world while the server is running by pointing your browser to http://localhost:8000/worlds/<WORLDID> . Where <WORLDID> is a unique identifier for the world that can be obtained by running `python manage.py ucore info`
 
